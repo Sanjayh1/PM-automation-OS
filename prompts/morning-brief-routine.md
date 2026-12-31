@@ -2,7 +2,7 @@
 
 **What it does:** Reads your calendar every weekday morning, pulls the recent email history for anyone in a meeting with 2+ people, and posts a one-paragraph prep note per meeting to your Slack DM before you're awake.
 
-**Where to run it:** claude.ai/code/routines. New Routine, paste the prompt below, attach only Google Calendar and Gmail as connectors, set the schedule, then hit **Run Now** once before you trust it on autopilot.
+**Where to run it:** claude.ai/code/routines. New Routine, paste the prompt below, attach only Google Calendar, Gmail and Slack as connectors, set the schedule, then hit **Run Now** once before you trust it on autopilot.
 
 **What to customize:** Swap "Google Calendar" and "Slack DM" for wherever your calendar and your preferred inbox for this actually live. If you don't use Slack, change the last line to "Post the result to [your channel]". email, a Notion page, whatever you check first each morning.
 
