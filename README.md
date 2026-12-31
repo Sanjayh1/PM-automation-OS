@@ -1,33 +1,49 @@
-# The PM Automation attendee pack
+# The Automation OS
 
-Everything from today's session, free: every prompt, the /goal templates, all 12 tested loops, the 20-task table as a one-pager, and the definitional table. It's yours whether or not you join the cohort.
+Claude prompts, goal templates, and recurring loops for the work product managers repeat every week: business reviews, interview synthesis, backlog triage, competitor monitoring, and stakeholder updates.
+ 
+Each automation is a plain Markdown file you can copy, point at your own data, and run. Fictional demo data is included, so you can test everything before connecting real accounts.
 
-## Your 15-minute first move
+## Start here: 15 minutes
 
-Don't read the whole pack today. Do this instead:
-
-1. Open `prompts/morning-brief-routine.md`.
+1. Open [`prompts/morning-brief-routine.md`](prompts/morning-brief-routine.md).
 2. Copy the prompt into a new Routine at claude.ai/code/routines.
-3. Attach only Google Calendar and Gmail. Detach everything else.
-4. Click **Run Now**. Watch it finish.
-5. Check Slack. Read what came back.
+3. Attach only Google Calendar, Gmail, and Slack. Detach everything else.
+4. Click **Run Now** and watch it finish.
+5. Check your Slack DM for the brief.
 
-That's the whole move. One scheduled task, built and proven in 15 minutes. Everything else in this pack is the same shape, scaled up.
+If you don't use Slack, change the last line of the prompt to send the brief somewhere else.
 
 ## What's in here
 
 | Folder / file | What it is |
 |---|---|
-| `definitions.md` | The six-primitive table: scheduled task, goal, loop, workflow, sub-agent, graph. Screenshot it. |
-| `20-tasks-map.md` | The 20 most common PM tasks, mapped to the primitive that runs them. |
-| `prompts/` | Every prompt shown live in the session, one file each, copy-paste ready. |
-| `goal-templates/` | The three-part finish-line template, plus 3 filled examples. |
-| `loops/` | All 12 tested loops. Each file has the full 6 pieces: trigger, skill file, maker, checker, gate, state file. |
-| `demo-workspace/` | The fictional test data used in every demo in the session. Rehearse here before pointing anything at your real accounts. |
-| `live-demo-kit.md` | The run sheet used to fire the two live demos, if you want to see exactly how they were staged. |
+| `definitions.md` | The six building blocks: scheduled task, goal, loop, workflow, sub-agent, graph. |
+| `20-tasks-map.md` | 20 common PM tasks, each mapped to the building block that fits it. |
+| `prompts/` | Copy-paste prompts, one per file. |
+| `goal-templates/` | A three-part finish-line template, plus three filled examples. |
+| `loops/` | 12 recurring loops, from weekly business reviews to metric anomaly alerts. |
+| `demo-workspace/` | Fictional emails, interviews, tickets, and metrics for practice. |
+| `live-demo-kit.md` | The run sheet for demoing two of these automations live. |
 
+## How a loop is built
+ 
+Every loop has the same six pieces:
+ 
+1. **Trigger:** what starts it, such as a schedule or an event.
+2. **Skill file:** the full prompt.
+3. **Maker:** drafts the output.
+4. **Checker:** verifies the draft, for example by tracing each number to its source.
+5. **Gate:** decides whether the output gets posted.
+6. **State file:** carries memory from one run to the next.
+ 
 ## How to use it
-
-Start with the 15-minute move above. Once one scheduled task is running, come back and pick your next row from `20-tasks-map.md`. Most PMs build a loop second, since that's where the memory problem from primitive 1 gets solved.
-
-This is the primer. Cohort 4 goes deeper: landpmjob.com.
+ 
+1. Find a task you do every week in [`20-tasks-map.md`](20-tasks-map.md).
+2. Open the matching prompt, goal template, or loop, if there is one.
+3. Run it against `demo-workspace/` first.
+4. Swap in your own data and review the first few outputs before you put it on a schedule.
+ 
+## Credits
+ 
+Based on PM Automation webinar ([landpmjob.com](https://landpmjob.com)). The original prompts, templates, loops, and demo data come from that session.
