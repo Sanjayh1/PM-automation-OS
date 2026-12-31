@@ -24,6 +24,7 @@ If you don't use Slack, change the last line of the prompt to send the brief som
 | `goal-templates/` | A three-part finish-line template, plus three filled examples. |
 | `loops/` | 12 recurring loops, from weekly business reviews to metric anomaly alerts. |
 | `demo-workspace/` | Fictional emails, interviews, tickets, and metrics for practice. |
+| [`examples/`](examples/weekly-business-review/run-notes.md) | A test run of the weekly business review loop on the demo data, with output and run notes. |
 
 ## How a loop is built
  

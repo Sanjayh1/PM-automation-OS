@@ -29,7 +29,7 @@ Post the result to my Slack DM. No preamble, no summary of what you did.
 ## The three rules that make this work
 
 1. **Write instructions, not questions.** A Routine that asks you something mid-run stalls until you answer it. Front-load every decision into the prompt.
-2. **Strip connectors to the 3 it needs.** A new Routine can see every account you've connected. Detach everything except Calendar and Gmail before the first run.
+2. **Strip connectors to the 3 it needs.** A new Routine can see every account you've connected. Detach everything except Calendar, Gmail, and Slack before the first run.
 3. **Run Now before you schedule.** Watch it end to end once. Don't hand it a 7:30 AM slot until you've seen a 7:30 AM output.
 
 ## Swap in your own data
