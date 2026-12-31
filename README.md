@@ -1,4 +1,4 @@
-# The Automation OS
+# PM Automation OS
 
 Claude prompts, goal templates, and recurring loops for the work product managers repeat every week: business reviews, interview synthesis, backlog triage, competitor monitoring, and stakeholder updates.
  
@@ -45,4 +45,4 @@ Every loop has the same six pieces:
  
 ## Credits
  
-Based on PM Automation webinar ([landpmjob.com](https://landpmjob.com)). The original prompts, templates, loops, and demo data come from that session.
+Based on the PM Automation webinar ([landpmjob.com](https://landpmjob.com)). The original prompts, templates, loops, and demo data come from that session.
