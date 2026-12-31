@@ -1,8 +1,8 @@
 # Run notes: weekly business review loop
 
-**What this shows:** the same loop, on the same data, reached the same main finding each time but disagreed on whether the review was ready to send. The cause was a vague rule in the prompt, so the rule was rewritten and tested again.
+**What this shows:** the same loop, on the same data, reached the same main finding each time but disagreed on whether the review was ready to send. The cause was a vague rule in the prompt. The rewritten rule then made the right call in 6 of 6 runs, including two with planted errors.
 
-**Data:** the fictional files in `demo-workspace/`. **Dates:** Dec 30, 2026. These were manual test runs, not scheduled, and nothing was posted to Slack.
+**Data:** the fictional files in `demo-workspace/`. **Dates:** Dec 30 and 31, 2026. These were manual test runs, not scheduled, and nothing was posted to Slack.
 
 ## Files
 
@@ -17,6 +17,18 @@
 | 2 | New chat, first prompt | Send | Caught the ticket dates. Not independent: it could search the run 1 chat |
 | 3 | Incognito chat, first prompt | **Hold** | Same main finding, but blocked the review over missing files |
 | 4 | Incognito chat, new hold rule, two email threads added | Send, with flags | Caught that the DM spam spike belongs to the previous week |
+| 5 to 7 | Fresh Claude sessions, same rule and files as run 4 | Send, with flags (all 3) | Same decision each time |
+| 8 | Fresh session. Metrics file relabeled as the week of Jul 27 | **Hold** | Stopped for the wrong week |
+| 9 | Fresh session. Payout ledger added, totaling $20.5M for the week instead of $18.6M | **Hold** | Stopped because payouts would be up 7.3%, not down 2.6% |
+
+## Results
+
+| Test | Original rule | Rewritten rule |
+|---|---|---|
+| Clean data, should send | 2 of 3 | 4 of 4 |
+| Planted error, should hold | Not tested | 2 of 2 |
+
+All nine runs also found that the export's explanation for lower payouts didn't fit its own numbers.
 
 ## What went wrong
 
@@ -36,8 +48,9 @@ For example, the export counts 26 support tickets and the log has 25. That is no
 
 ## Limits
 
-- **The new rule has been tested once.** One send decision doesn't prove it's consistent.
-- **Run 4 also had more files than run 3,** so the new rule may not be the only reason it was sent.
+- **Six runs on one dataset is a small test.** Both planted errors were clear-cut. Subtler ones may get through.
+- **The original rule was tested with fewer files,** so the comparison between rules isn't exact.
+- **The lead story varied.** The decision was consistent, but some runs led with phishing and others with payouts.
 - **The memory hasn't been tested.** That needs a second week of data.
 - **View counts are estimates:** payouts divided by payout per 1K views. This assumes payouts are based on views.
 
@@ -47,7 +60,7 @@ For example, the export counts 26 support tickets and the log has 25. That is no
 - Added that the DM filter shipped on Aug 2, from `demo-workspace/bugs.md`.
 - Corrected total minutes from 4.7% to 4.8%, and shortened some wording.
 
-## Prompt used in run 4
+## Prompt used in runs 4 to 9
 
 ```
 Weekly business review loop: synthesize this week's metrics vs last
@@ -83,4 +96,4 @@ Start the reply with SEND or HOLD and the reason.
 
 ## Who did what
 
-Sanjay Harkawat ran runs 2 to 4. Claude produced the reviews and drafted the prompt changes and these notes.
+Sanjay Harkawat ran runs 2 to 4 and directed runs 5 to 9. Claude set up and ran runs 5 to 9, produced the reviews, and drafted the prompt changes and these notes.
